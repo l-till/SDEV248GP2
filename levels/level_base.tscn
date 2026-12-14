@@ -1,0 +1,217 @@
+[gd_scene format=3 uid="uid://dp5b86lku6upo"]
+
+[ext_resource type="Script" uid="uid://cuio515dxmjcv" path="res://levels/level_base.gd" id="1_da5si"]
+[ext_resource type="Texture2D" uid="uid://cyteoa42qqttr" path="res://levels/level_assets/OfficeTileset.png" id="2_ep22m"]
+[ext_resource type="Texture2D" uid="uid://dgm1da2288il6" path="res://levels/level_assets/Hadrun-IV_tileset.png" id="3_jd1fy"]
+[ext_resource type="PackedScene" uid="uid://dvl2xtvp1rj0b" path="res://ui/hud.tscn" id="4_ep22m"]
+[ext_resource type="AudioStream" uid="uid://cxh13ybsqc6os" path="res://assets/audio/850263__loudkevin__ocean-185bpmloop.mp3" id="4_jd1fy"]
+[ext_resource type="PackedScene" uid="uid://dwdsxnshxp2iv" path="res://player/player.tscn" id="4_ts4ud"]
+[ext_resource type="Script" uid="uid://bkn7v0870msao" path="res://levels/game_camera.gd" id="6_ts4ud"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cnvg6"]
+texture = ExtResource("3_jd1fy")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 8, -8, -8, 8, -8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:3/0 = 0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 8, -8, 8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, 8, -8, 8, -8, -8)
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5x0yr"]
+texture = ExtResource("2_ep22m")
+17:6/next_alternative_id = 4
+17:6/0 = 0
+17:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:6/0/custom_data_1 = "cookie"
+17:6/1 = 1
+17:6/1/custom_data_0 = "floppy"
+17:6/1/custom_data_1 = "block"
+17:6/2 = 2
+17:6/2/custom_data_0 = "cookie"
+17:6/2/custom_data_1 = "block"
+17:6/3 = 3
+17:6/3/custom_data_0 = "life"
+17:6/3/custom_data_1 = "block"
+18:6/0 = 0
+18:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:11/0 = 0
+0:0/size_in_atlas = Vector2i(6, 15)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-40, 112)
+20:13/size_in_atlas = Vector2i(2, 2)
+20:13/0 = 0
+20:13/0/texture_origin = Vector2i(-8, 8)
+14:12/size_in_atlas = Vector2i(5, 3)
+14:12/0 = 0
+14:12/0/texture_origin = Vector2i(-32, 16)
+11:10/size_in_atlas = Vector2i(2, 5)
+11:10/0 = 0
+11:10/0/texture_origin = Vector2i(-8, 32)
+11:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.814865, -22.208054, 24.038116, -22.504822, 23.939194, 8.062168, -8, 8)
+7:5/size_in_atlas = Vector2i(6, 5)
+7:5/0 = 0
+7:5/0/texture_origin = Vector2i(-40, 32)
+7:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8.692902, -20.9561, 87.86037, -21.266556, 87.86037, 8.537659, -8, 8)
+7:10/size_in_atlas = Vector2i(2, 5)
+7:10/0 = 0
+7:10/0/texture_origin = Vector2i(-8, 32)
+7:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.814865, -22.208054, 24.038116, -22.504822, 23.939194, 8.062168, -8, 8)
+20:0/size_in_atlas = Vector2i(2, 4)
+20:0/0 = 0
+20:0/0/texture_origin = Vector2i(-8, 24)
+20:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.3202515, -54.951336, 23.741348, -55.050255, 23.939194, 7.8643227, -7.518097, 8)
+17:1/size_in_atlas = Vector2i(2, 3)
+17:1/0 = 0
+17:1/0/texture_origin = Vector2i(-8, 16)
+17:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.122406, -38.925922, 23.642426, -38.728077, 23.939194, 7.8643227, -7.518097, 8)
+14:2/size_in_atlas = Vector2i(2, 2)
+14:2/0 = 0
+14:2/0/texture_origin = Vector2i(-8, 8)
+14:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.419174, -22.4059, 23.840271, -22.801586, 23.939194, 7.8643227, -7.518097, 8)
+20:8/0 = 0
+20:9/0 = 0
+21:8/0 = 0
+21:9/0 = 0
+14:11/size_in_atlas = Vector2i(3, 1)
+14:11/0 = 0
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -7.0052624, -6.7006865, -6.8022118, -7.208315, 8, -1.9289856, 8, -1.978445, -0.5395756, 8, -0.5395756)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -7.0052624, 8, -6.8022118, 8, -0.60915375, -8, -0.5395756)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(6.903736, -6.8022113, -7.1067886, -6.903737, -7.1067886, 8, 7.0052633, 8)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -7.0052624, 6.7006865, -6.8022118, 7.0052633, 8, 1.9289856, 8, 1.978445, -0.5395756, -8, -0.5395756)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 2.1583042, -8, 2.1583042, -0.8992939, 8, -0.5395756)
+8:1/0 = 0
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6.9037375, -8, -2.2335625, -8, -2.3350878, 8, -7.0052633, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -8, 8, -2.3381634, 8, -2.3381634, -0.71943474, 8, -0.5395756, 8, -8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6.903736, -6.8022113, 7.1067886, -6.903737, 7.1067886, 8, -7.0052633, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -7.0052624, 8, -6.8022118, 8, -0.60915375, -8, -0.5395756)
+9:2/0 = 0
+9:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -7.0052624, 6.7006865, -6.8022118, 7.208315, 8, 1.9289856, 8, 1.978445, -0.5395756, -8, -0.5395756)
+9:3/0 = 0
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(6.9037375, -8, 2.2335625, -8, 2.3350878, 8, 7.0052633, 8)
+10:3/0 = 0
+10:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -8, 8, 8, 2.3381634, 8, 2.3381634, -0.71943474, -8, -0.5395756, -8, -8)
+8:3/0 = 0
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -2.1583042, -8, -2.1583042, -0.8992939, -8, -0.5395756)
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(8, -7.0052624, -6.7006865, -6.8022118, -7.208315, 8, -1.9289856, 8, -1.978445, -0.5395756, 8, -0.5395756)
+
+[sub_resource type="TileSet" id="TileSet_hsoud"]
+physics_layer_0/collision_layer = 1
+custom_data_layer_0/name = "contents"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "type"
+custom_data_layer_1/type = 4
+sources/5 = SubResource("TileSetAtlasSource_5x0yr")
+sources/0 = SubResource("TileSetAtlasSource_cnvg6")
+
+[node name="LevelBase" type="Node2D" unique_id=627732271]
+script = ExtResource("1_da5si")
+
+[node name="GameCamera" type="Camera2D" parent="." unique_id=117155028]
+zoom = Vector2(1.5, 1.5)
+script = ExtResource("6_ts4ud")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=590415821]
+
+[node name="Layer0" type="TileMapLayer" parent="." unique_id=1294914884 groups=["tilemap"]]
+tile_set = SubResource("TileSet_hsoud")
+
+[node name="Layer1" type="TileMapLayer" parent="." unique_id=555049369 groups=["tilemap"]]
+tile_set = SubResource("TileSet_hsoud")
+
+[node name="Layer2" type="TileMapLayer" parent="." unique_id=1512482852 groups=["tilemap"]]
+tile_set = SubResource("TileSet_hsoud")
+
+[node name="Items" type="TileMapLayer" parent="." unique_id=1292060143 groups=["tilemap"]]
+tile_set = SubResource("TileSet_hsoud")
+
+[node name="Danger" type="TileMap" parent="." unique_id=1675118252 groups=["danger"]]
+format = 2
+
+[node name="Player" parent="." unique_id=1100637755 instance=ExtResource("4_ts4ud")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=98094152]
+
+[node name="HUD" parent="CanvasLayer" unique_id=199412858 instance=ExtResource("4_ep22m")]
+
+[node name="GameMusic" type="AudioStreamPlayer" parent="." unique_id=672824104]
+stream = ExtResource("4_jd1fy")
+autoplay = true
+parameters/looping = false
+
+[node name="Ladders" type="Area2D" parent="." unique_id=1729929943]
+collision_layer = 8
+collision_mask = 2
+
+[node name="CameraZones" type="Node2D" parent="." unique_id=763481569]
+
+[node name="KillZone" type="Area2D" parent="." unique_id=1328392638]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillZone" unique_id=1664683929]
+
+[node name="Goal" type="Area2D" parent="." unique_id=1549691577]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Goal" unique_id=846042737]
+
+[node name="Doors" type="Node" parent="." unique_id=100887244]
+
+[connection signal="body_entered" from="Ladders" to="." method="_on_ladders_body_entered"]
+[connection signal="body_exited" from="Ladders" to="." method="_on_ladders_body_exited"]
+[connection signal="body_entered" from="KillZone" to="." method="_on_kill_zone_body_entered"]
+[connection signal="body_entered" from="Goal" to="." method="_on_goal_body_entered"]

@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://d0qeuv6qryqnb"]
+
+[ext_resource type="Script" uid="uid://d1yf1eax2r8q" path="res://items/buster_shot.gd" id="1_r8t65"]
+[ext_resource type="Texture2D" uid="uid://ce2djcvw5kdcm" path="res://items/item_assets/BusterBlast.png" id="2_g1i55"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g1i55"]
+atlas = ExtResource("2_g1i55")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j7maq"]
+atlas = ExtResource("2_g1i55")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pjjyj"]
+atlas = ExtResource("2_g1i55")
+region = Rect2(96, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kwmue"]
+atlas = ExtResource("2_g1i55")
+region = Rect2(112, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mnkcq"]
+atlas = ExtResource("2_g1i55")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wyyxu"]
+atlas = ExtResource("2_g1i55")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1uqe8"]
+atlas = ExtResource("2_g1i55")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2fypx"]
+atlas = ExtResource("2_g1i55")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g1i55"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g1i55")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j7maq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pjjyj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kwmue")
+}],
+"loop": 1,
+"name": &"charged_shot",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mnkcq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wyyxu")
+}],
+"loop": 1,
+"name": &"charging",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1uqe8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2fypx")
+}],
+"loop": 0,
+"name": &"normal_shot",
+"speed": 5.0
+}]
+
+[node name="BusterShot" type="Area2D" unique_id=845318719]
+script = ExtResource("1_r8t65")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=342915032]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=613209045]
+sprite_frames = SubResource("SpriteFrames_g1i55")
+animation = &"charging"

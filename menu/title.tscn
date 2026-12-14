@@ -1,0 +1,154 @@
+[gd_scene format=3 uid="uid://uwc4mbjab35q"]
+
+[ext_resource type="Script" uid="uid://cak5vpn232c6x" path="res://menu/title.gd" id="1_r080e"]
+[ext_resource type="Texture2D" uid="uid://dbe5t1glc4exm" path="res://levels/level_assets/Blackhole2Purple.png" id="2_2gfjt"]
+[ext_resource type="FontFile" uid="uid://d117vdibr588y" path="res://assets/Kenney Thick.ttf" id="3_w56uq"]
+[ext_resource type="AudioStream" uid="uid://b8udxvurnlmw3" path="res://assets/audio/852701__logicmoon__neon-bleed.wav" id="5_p8fhk"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_vrw70"]
+font = ExtResource("3_w56uq")
+font_size = 35
+
+[sub_resource type="LabelSettings" id="LabelSettings_jww8j"]
+font = ExtResource("3_w56uq")
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_n4yrn"]
+font = ExtResource("3_w56uq")
+font_size = 23
+
+[sub_resource type="Animation" id="Animation_0a2fy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Title:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(56, -232)]
+}
+
+[sub_resource type="Animation" id="Animation_c5dlv"]
+resource_name = "intro"
+length = 1.0333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Message:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Title:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(56, -232), Vector2(60, 145.5)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fwblt"]
+_data = {
+&"RESET": SubResource("Animation_0a2fy"),
+&"intro": SubResource("Animation_c5dlv")
+}
+
+[node name="Title" type="Control" unique_id=821086419]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r080e")
+
+[node name="Backdrop" type="TextureRect" parent="." unique_id=1804819177]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -78.0
+offset_right = 344.85706
+offset_bottom = 209.99994
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_2gfjt")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Title" type="Label" parent="." unique_id=87225482]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -264.0
+offset_top = -412.0
+offset_right = 270.0
+offset_bottom = -286.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Escape 
+From
+Hadron-IV"
+label_settings = SubResource("LabelSettings_vrw70")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Controls" type="Label" parent="." unique_id=1777806118]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.866
+anchor_right = 0.5
+anchor_bottom = 0.866
+offset_left = -359.0
+offset_top = -49.168
+offset_right = 357.0
+offset_bottom = -13.168
+grow_horizontal = 2
+grow_vertical = 0
+text = "Press ENTER for Controls"
+label_settings = SubResource("LabelSettings_jww8j")
+horizontal_alignment = 1
+
+[node name="Message" type="Label" parent="." unique_id=337924594]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -203.5
+offset_top = -54.0
+offset_right = 203.5
+grow_horizontal = 2
+grow_vertical = 0
+text = "Press SPACE to Play"
+label_settings = SubResource("LabelSettings_n4yrn")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1660274114]
+libraries/ = SubResource("AnimationLibrary_fwblt")
+autoplay = &"intro"
+
+[node name="IntroMusic" type="AudioStreamPlayer" parent="." unique_id=156464796]
+stream = ExtResource("5_p8fhk")
+autoplay = true

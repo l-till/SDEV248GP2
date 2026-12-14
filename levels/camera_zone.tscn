@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c65obeobgclw8"]
+
+[ext_resource type="Script" uid="uid://bnxsgqktuska4" path="res://levels/camera_zone.gd" id="1_1w8ab"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_65f5o"]
+resource_local_to_scene = true
+size = Vector2(480, 270)
+
+[node name="CameraZone" type="Area2D" unique_id=910659210]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_1w8ab")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=678282196]
+shape = SubResource("RectangleShape2D_65f5o")

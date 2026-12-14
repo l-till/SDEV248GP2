@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c2tptqnx47jgi"]
+
+[ext_resource type="Script" uid="uid://dsclfa2og7t" path="res://items/door.gd" id="1_yby7g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_65f5o"]
+resource_local_to_scene = true
+
+[node name="Door" type="Area2D" unique_id=90744966]
+script = ExtResource("1_yby7g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=123275524]
+shape = SubResource("RectangleShape2D_65f5o")
+
+[node name="Spawn" type="Marker2D" parent="." unique_id=418582168]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

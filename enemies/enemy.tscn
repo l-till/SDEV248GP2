@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dorouogbae2la"]
+
+[ext_resource type="Script" uid="uid://cik6cqq3c3iqb" path="res://enemies/enemy.gd" id="1_pbe8e"]
+[ext_resource type="Texture2D" uid="uid://cyteoa42qqttr" path="res://levels/level_assets/OfficeTileset.png" id="2_7frlh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7frlh"]
+atlas = ExtResource("2_7frlh")
+region = Rect2(320, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_orwns"]
+atlas = ExtResource("2_7frlh")
+region = Rect2(320, 128, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_65f5o"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7frlh")
+}],
+"loop": 1,
+"name": &"death",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_orwns")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_av6w5"]
+radius = 5.5
+height = 15.999999
+
+[node name="WhiteRoomba" type="CharacterBody2D" unique_id=334778365 groups=["enemies"]]
+collision_layer = 4
+collision_mask = 5
+script = ExtResource("1_pbe8e")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1360340410]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_65f5o")
+animation = &"death"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2100389131]
+position = Vector2(0, -5.5)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_av6w5")
+
+[node name="EnemyHitSound" type="AudioStreamPlayer" parent="." unique_id=904147390]
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1431823543]
+rect = Rect2(-12, -11, 20, 11)
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
