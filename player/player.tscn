@@ -416,9 +416,11 @@ script = ExtResource("1_g1dw6")
 metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1236499434 groups=["player"]]
+texture_filter = 1
 position = Vector2(0, -11)
 sprite_frames = SubResource("SpriteFrames_ehbkx")
-animation = &"attack_up"
+animation = &"idle_right"
+frame_progress = 0.0012144676
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=286778008 groups=["player"]]
 visible = false

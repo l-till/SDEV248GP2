@@ -24,8 +24,7 @@ GameState="*uid://bk1msxy0mkjps"
 window/size/viewport_width=640
 window/size/viewport_height=360
 window/size/mode=2
-window/stretch/mode="viewport"
-window/stretch/aspect="expand"
+window/stretch/mode="canvas_items"
 window/stretch/scale_mode="integer"
 
 [input]
