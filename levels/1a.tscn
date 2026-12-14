@@ -43,6 +43,7 @@ position = Vector2(116, 336)
 metadata/_edit_use_anchors_ = true
 
 [node name="CameraZones" parent="." index="12" unique_id=763481569]
+visible = false
 position = Vector2(508, 521)
 
 [node name="CameraZone" parent="CameraZones" index="0" unique_id=910659210 instance=ExtResource("2_rctb2")]

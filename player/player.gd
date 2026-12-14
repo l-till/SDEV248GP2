@@ -35,6 +35,7 @@ var debug_fly: bool = false
 @export var pogo_bounce_velocity := 350.0
 @export var knockback_strength := 120.0
 @export var knockback_decay := 500.0
+@export var attack_duration: float = 0.25
 
 var moveable = true
 var last_direction: int = 1
@@ -118,10 +119,10 @@ func change_state(new_state):
 	match player_state:
 		PlayerState.IDLE:
 			if not is_attacking:
-				$AnimatedSprite2D.play("idle")
+				$AnimatedSprite2D.play("idle_left" if last_direction < 0 else "idle_right")
 		PlayerState.RUN:
 			if not is_attacking:
-				$AnimatedSprite2D.play("run")
+				$AnimatedSprite2D.play("run_left" if last_direction < 0 else "run_right")
 		PlayerState.JUMP:
 			if not is_attacking:
 				$AnimatedSprite2D.play("jump_up")
@@ -167,9 +168,9 @@ func _physics_process(delta):
 		jump_count = 0
 	
 	# falling animation
-	if player_state == PlayerState.JUMP and velocity.y > 0:
-			if $AnimatedSprite2D.animation != "jump_down":
-					$AnimatedSprite2D.play("jump_down")
+	if player_state == PlayerState.JUMP and velocity.y > 0 and not is_attacking:
+		if $AnimatedSprite2D.animation != "jump_down":
+			$AnimatedSprite2D.play("jump_down")
 
 	# update animations
 	play_anim()
@@ -255,8 +256,6 @@ func attack():
 		return
 	
 	attack_direction = get_attack_direction()
-	
-	# prevent downward attacks on the ground
 	if attack_direction == "":
 		return
 	
@@ -268,7 +267,9 @@ func attack():
 	sword_hitbox.set_deferred("monitoring", true)
 	
 	$AnimatedSprite2D.play("attack_" + attack_direction)
-	await $AnimatedSprite2D.animation_finished
+	await get_tree().create_timer(attack_duration).timeout
+	if not is_attacking:
+		return
 	sword_hitbox.set_deferred("monitoring", false)
 	is_attacking = false
 
