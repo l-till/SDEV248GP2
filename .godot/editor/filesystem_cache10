@@ -1,17 +1,17 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1797220150
+::res://::1797710969
 icon.svg::CompressedTexture2D::196786810933057630::1796767985::1797220150::1::::<><><>0<>0<>976b926bdf247cddca521d06da20df4a<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 main.tscn::PackedScene::2573321527139879998::1797197285::0::1::::<><><>0<>0<><>::
 ::res://assets/::1797220150
 icon.svg::CompressedTexture2D::6400383864272894872::1796258958::1797220150::1::::<><><>0<>0<>3a8fdee87a74a40bc91d7f800cdc1008<>res://.godot/imported/icon.svg-56083ea2a1f1a4f1e49773bdc6d7826c.ctex::
 Kenney Thick.ttf::FontFile::9039826422712086302::1796258958::1797220150::1::::<><><>0<>0<>3da4e9576c21976eeaee4470901ae6e5<>res://.godot/imported/Kenney Thick.ttf-6b7fa3fe010e7f2afd74e9614d2176dd.fontdata::
-::res://assets/audio/::1797220150
+::res://assets/audio/::1797220151
 101799__robinhood76__01911-air-leak.wav::AudioStreamWAV::8592393406353170046::1796258958::1797220151::1::::<><><>0<>0<>27e3c39d80b7650459a2ac39ca423c10<>res://.godot/imported/101799__robinhood76__01911-air-leak.wav-1b3b94ed3ce09d1e972d56738f056b8a.sample::
 720106__baggonotes__player_jump1.wav::AudioStreamWAV::7170650185764804897::1796258958::1797220150::1::::<><><>0<>0<>bc583a6332a0d2e67fd7f6b93b8fd6a2<>res://.godot/imported/720106__baggonotes__player_jump1.wav-ea00c939dadc06448db1f2737b4a3a8b.sample::
 850263__loudkevin__ocean-185bpmloop.mp3::AudioStreamMP3::6403265322325172346::1796258958::1797220150::1::::<><><>0<>0<>7ebc64d2ac8f3471c04c5c83e546ada0<>res://.godot/imported/850263__loudkevin__ocean-185bpmloop.mp3-d2c7bdf76deec85b026706dbb734b624.mp3str::
 852701__logicmoon__neon-bleed.wav::AudioStreamWAV::4744164437744140160::1796258958::1797220151::1::::<><><>0<>0<>d5942b486f59e29d5725c42b841ac85d<>res://.godot/imported/852701__logicmoon__neon-bleed.wav-ba1cc9bf3a49dd459f607c3b95f2aaa9.sample::
 credit.txt::TextFile::-1::1796258958::0::1::::<><><>0<>0<><>::
-::res://enemies/::1797196322
+::res://enemies/::1797220150
 enemy.gd::GDScript::5356882558761076929::1796258958::0::1::::<>CharacterBody2D<><>0<>0<><>::
 enemy.tscn::PackedScene::8177886782248953890::1796258958::0::1::::<><><>0<>0<><>::uid://cik6cqq3c3iqb::::res://enemies/enemy.gd<>uid://cyteoa42qqttr::::res://levels/level_assets/OfficeTileset.png
 roomba.png::CompressedTexture2D::8057094291043092486::1797045309::1797220150::1::::<><><>0<>0<>e8e991dd3cb90531de96a25cbaee7399<>res://.godot/imported/roomba.png-c479506ad709921b6f470c8af5cb1db0.ctex::
@@ -36,7 +36,7 @@ cookie.png::CompressedTexture2D::9130262304057262957::1796258958::1797220150::1:
 EnemyBuster.png::CompressedTexture2D::6854590863733440083::1797045647::1797220150::1::::<><><>0<>0<>680b8c36ed5857dd3a88ccb481f47c86<>res://.godot/imported/EnemyBuster.png-f99af17dec7fbdab7279434e6001d787.ctex::
 Life.png::CompressedTexture2D::7394631416855804137::1796258958::1797220150::1::::<><><>0<>0<>d3a2f47e6811f47ae8b50681c668cce2<>res://.godot/imported/Life.png-a9fff0e54407f51f8f6a8a474ba9e317.ctex::
 Spinning-Floppy-Disk.png::CompressedTexture2D::6838212556927272140::1796258958::1797220150::1::::<><><>0<>0<>3a0a7a8317da694d10d0179f169809a5<>res://.godot/imported/Spinning-Floppy-Disk.png-fcf9844aced00cab80dca8d7b55a2d52.ctex::
-::res://items/item_assets/coin/::1797196322
+::res://items/item_assets/coin/::1797220150
 coin-frame-1.png::CompressedTexture2D::3714874467263472843::1796258958::1797220150::1::::<><><>0<>0<>738942de67c57360806771dea1ba1b96<>res://.godot/imported/coin-frame-1.png-8331492bef09cc27f869d9bd969c6f93.ctex::
 coin-frame-2.png::CompressedTexture2D::4613468251716491620::1796258958::1797220150::1::::<><><>0<>0<>a8a950b50066d5c44f91040b4d69a081<>res://.godot/imported/coin-frame-2.png-109c155a918a7c67c8d7c65f59ddc9b1.ctex::
 coin-frame-3.png::CompressedTexture2D::3748027072170118324::1796258958::1797220150::1::::<><><>0<>0<>69c144d008d501bbcfe8f2a6981c8869<>res://.godot/imported/coin-frame-3.png-04c5b82eec6aae3d2d8260a4c106c9b9.ctex::
@@ -48,19 +48,19 @@ coin-frame-8.png::CompressedTexture2D::894676818385129239::1796258958::179722015
 coin-frame-9.png::CompressedTexture2D::4841696140057613852::1796258958::1797220150::1::::<><><>0<>0<>12caeee2edab872290fe7b8e530441f1<>res://.godot/imported/coin-frame-9.png-42bb6a82c6f6067b54613cd513bd6a4a.ctex::
 coin-frame-10.png::CompressedTexture2D::2809951894057847882::1796258958::1797220150::1::::<><><>0<>0<>e4f013ac5b36f98ba37a86afbabc2392<>res://.godot/imported/coin-frame-10.png-605598595b26bb5da79602d6a4b2328e.ctex::
 coin-frame-11.png::CompressedTexture2D::5339756628996275049::1796258958::1797220150::1::::<><><>0<>0<>ed04a6cdeee170564e66a64f1ed3534b<>res://.godot/imported/coin-frame-11.png-dbd577846a14784d89f88b4c0cd88573.ctex::
-::res://levels/::1797219885
-1a.tscn::PackedScene::6516319542008475169::1797218575::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://bhcm2g21kqqma::::res://levels/level_assets/Hopper.png
-1b.tscn::PackedScene::4240253637921360207::1797219885::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png
-1c.tscn::PackedScene::5101558778264351312::1797219885::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn
+::res://levels/::1797272966
+1a.tscn::PackedScene::6516319542008475169::1797272495::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://bhcm2g21kqqma::::res://levels/level_assets/Hopper.png
+1b.tscn::PackedScene::4240253637921360207::1797272495::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png
+1c.tscn::PackedScene::5101558778264351312::1797272495::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://dbyos8c3elo5u::::res://levels/level_assets/Stinger.png
 camera_zone.gd::GDScript::3347460816676487925::1796344418::0::1::::CameraZone<>Area2D<><>0<>0<><>::
 camera_zone.tscn::PackedScene::7011478908253842633::1796343342::0::1::::<><><>0<>0<><>::uid://bnxsgqktuska4::::res://levels/camera_zone.gd
 game_camera.gd::GDScript::3117127841866865414::1796344576::0::1::::GameCamera<>Camera2D<><>0<>0<><>::
 level_01.tscn::PackedScene::2991579343875428325::1796264466::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://dvqv8ogs0nnpl::::res://levels/level_assets/SuperITGuyMap1-1.png<>uid://dorouogbae2la::::res://enemies/enemy.tscn
 level_02.tscn::PackedScene::6772914265118974765::1796588413::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn
-level_base.gd::GDScript::6194038286013965741::1796771839::0::1::::<>Node2D<><>0<>0<><>::
+level_base.gd::GDScript::6194038286013965741::1797272966::0::1::::<>Node2D<><>0<>0<><>::
 level_base.tscn::PackedScene::8274147332162236308::1797198320::0::1::::<><><>0<>0<><>::uid://cuio515dxmjcv::::res://levels/level_base.gd<>uid://cyteoa42qqttr::::res://levels/level_assets/OfficeTileset.png<>uid://dgm1da2288il6::::res://levels/level_assets/Hadrun-IV_tileset.png<>uid://dvl2xtvp1rj0b::::res://ui/hud.tscn<>uid://cxh13ybsqc6os::::res://assets/audio/850263__loudkevin__ocean-185bpmloop.mp3<>uid://dwdsxnshxp2iv::::res://player/player.tscn<>uid://bkn7v0870msao::::res://levels/game_camera.gd
 level_test.tscn::PackedScene::41420298015245838::1796584996::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn
-::res://levels/level_assets/::1797220150
+::res://levels/level_assets/::1797220151
 Blackhole2Purple.png::CompressedTexture2D::7239565220980299410::1797198698::1797220150::1::::<><><>0<>0<>8d0fc7c802343c6a9adb1788d55e3ad4<>res://.godot/imported/Blackhole2Purple.png-a878677cd2cda49fbdfbdc463a4981a3.ctex::
 Hadrun-IV_tileset.png::CompressedTexture2D::7606751688131738989::1797219739::1797220150::1::::<><><>0<>0<>ea444fe89a31706be83d6654434033ac<>res://.godot/imported/Hadrun-IV_tileset.png-2c39e38ce1612cf65548459eef092f1b.ctex::
 Hopper.png::CompressedTexture2D::2882648523061229304::1781823348::1797220150::1::::<><><>0<>0<>eb06f64ef9a49dbf7e23a12ad9fff520<>res://.godot/imported/Hopper.png-c4de17c4aa9fba329841278d6b84d3fd.ctex::
@@ -84,11 +84,11 @@ title.gd::GDScript::4795344965579744629::1797035686::0::1::::<>Control<><>0<>0<>
 title.tscn::PackedScene::1449367037592735332::1797219523::0::1::::<><><>0<>0<><>::uid://cak5vpn232c6x::::res://menu/title.gd<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://d117vdibr588y::::res://assets/Kenney Thick.ttf<>uid://b8udxvurnlmw3::::res://assets/audio/852701__logicmoon__neon-bleed.wav
 win.gd::GDScript::7179568504970949836::1796262720::0::1::::<>Control<><>0<>0<><>::
 win.tscn::PackedScene::6593689134423599947::1796264466::0::1::::<><><>0<>0<><>::uid://daj3pdv5s02o3::::res://menu/win.gd<>uid://b2gu5qsi4stj0::::res://menu/menu_assets/Retro Pixel-Art IT Server Room.png
-::res://menu/menu_assets/::1797196322
+::res://menu/menu_assets/::1797220150
 Retro Pixel-Art IT Server Room.png::CompressedTexture2D::4295174510699858935::1796258958::1797220150::1::::<><><>0<>0<>59ad76710018dbb02ef6de1e5951e788<>res://.godot/imported/Retro Pixel-Art IT Server Room.png-b2759abf9b0f7314bf5c29e0744f8e7f.ctex::
-::res://player/::1797218422
-player.gd::GDScript::1394659974971550026::1797207065::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
-player.tscn::PackedScene::8710744434467240025::1797207193::0::1::::<><><>0<>0<><>::uid://t4t31aghf4s1::::res://player/player.gd<>uid://ba7qwiy8e5e23::::res://player/player_assets/SpaceGuy.png<>uid://dafrtcogfsn7n::::res://assets/audio/720106__baggonotes__player_jump1.wav<>uid://ce2djcvw5kdcm::::res://items/item_assets/BusterBlast.png
+::res://player/::1797273706
+player.gd::GDScript::1394659974971550026::1797273706::0::1::::Player<>CharacterBody2D<><>0<>0<><>::
+player.tscn::PackedScene::8710744434467240025::1797220712::0::1::::<><><>0<>0<><>::uid://t4t31aghf4s1::::res://player/player.gd<>uid://ba7qwiy8e5e23::::res://player/player_assets/SpaceGuy.png<>uid://dafrtcogfsn7n::::res://assets/audio/720106__baggonotes__player_jump1.wav<>uid://ce2djcvw5kdcm::::res://items/item_assets/BusterBlast.png
 ::res://player/player_assets/::1797220150
 ITGuy.png::CompressedTexture2D::8860386803274470087::1796258958::1797220150::1::::<><><>0<>0<>62a5a7e3ecf15e50a3b0e3bb4de76df6<>res://.godot/imported/ITGuy.png-3dfe90279e472c2f1382f6f9a7cdd51c.ctex::
 ITGuyAdvance.png::CompressedTexture2D::8891831146457624512::1796843527::1797220150::1::::<><><>0<>0<>a4e92116d872a064cdb7f30214c9eb28<>res://.godot/imported/ITGuyAdvance.png-6d058f93ecec05605d11995cc85f8299.ctex::
