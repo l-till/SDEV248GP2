@@ -11,9 +11,9 @@ const START_LIVES = 3
 const START_HEALTH = 100
 
 # LEVEL CONSTANTS
-const title_screen = "res://main/title.tscn"
-const game_over_screen = "res://main/game_over.tscn"
-const win_screen = "res://main/win.tscn"
+const title_screen = "res://menu/title.tscn"
+const game_over_screen = "res://menu/game_over.tscn"
+const win_screen = "res://menu/win.tscn"
 const scene_1a = preload("res://levels/1a.tscn")
 const scene_1b = preload("res://levels/1b.tscn")
 const scene_1c = preload("res://levels/1c.tscn")
@@ -111,7 +111,7 @@ func go_to_level(level_tag, destination_tag):
 #			heal_full()
 		spawn_door_tag = destination_tag
 #		update_room_music(level_tag)
-		get_tree().change_scene_to_packed(scene_to_load)
+		get_tree().change_scene_to_packed.call_deferred(scene_to_load)
 
 #
 func trigger_player_spawn(position: Vector2, direction: String):
@@ -119,14 +119,15 @@ func trigger_player_spawn(position: Vector2, direction: String):
 
 #
 func game_over():
-	get_tree().change_scene_to_file(game_over_screen)
+	get_tree().change_scene_to_file.call_deferred(game_over_screen)
 
 #
 func win():
-	get_tree().change_scene_to_file(win_screen)
+	get_tree().change_scene_to_file.call_deferred(win_screen)
 
 
 # restart after game over
 func restart():
 	reset()
-	get_tree().change_scene_to_file(title_screen)
+	spawn_door_tag = null
+	get_tree().change_scene_to_file.call_deferred("res://menu/title.tscn")

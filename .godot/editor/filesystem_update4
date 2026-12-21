@@ -1,0 +1,6 @@
+res://levels/level_base.gd
+res://levels/1a.tscn
+res://player/player.gd
+res://main/game_state.gd
+res://menu/game_over.tscn
+res://menu/win.tscn

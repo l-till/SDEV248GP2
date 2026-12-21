@@ -103,9 +103,8 @@ func set_lives():
 
 func _on_spawn(position: Vector2, direction: String):
 	global_position = position
-	last_direction = -1 if direction == "left" else 1
-	$AnimatedSprite2D.play("idle_left" if last_direction < 0 else "idle_right")
-	$AnimatedSprite2D.stop()
+	$AnimatedSprite2D.play("idle_" + direction)
+
 
 
 ##############################################

@@ -63,7 +63,7 @@ shape = SubResource("RectangleShape2D_05ebl")
 position = Vector2(766, 311)
 destination_level_tag = "1b"
 destination_door_tag = "W"
-spawn_direction = "right"
+spawn_direction = "left"
 
 [node name="CollisionShape2D" parent="Doors/Door_E" index="0" unique_id=123275524]
 position = Vector2(0, 1)

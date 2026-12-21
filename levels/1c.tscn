@@ -6,14 +6,17 @@
 [ext_resource type="PackedScene" uid="uid://c65obeobgclw8" path="res://levels/camera_zone.tscn" id="2_wv1g5"]
 [ext_resource type="Texture2D" uid="uid://dbyos8c3elo5u" path="res://levels/level_assets/Stinger.png" id="3_yihdq"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_6cpca"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yihdq"]
 resource_local_to_scene = true
 size = Vector2(752, 400)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q2kax"]
 size = Vector2(1059, 20)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_5pxtx"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t1e8u"]
+size = Vector2(20, 84)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6cpca"]
 resource_local_to_scene = true
 size = Vector2(20, 48)
 
@@ -44,7 +47,7 @@ position = Vector2(1057, 227)
 
 [node name="CollisionShape2D" parent="CameraZones/CameraZone" index="0" unique_id=678282196]
 position = Vector2(-681, -27)
-shape = SubResource("RectangleShape2D_6cpca")
+shape = SubResource("RectangleShape2D_yihdq")
 
 [node name="KillZone" parent="." index="13" unique_id=1328392638]
 position = Vector2(1091, 499)
@@ -52,6 +55,13 @@ position = Vector2(1091, 499)
 [node name="CollisionShape2D" parent="KillZone" index="0" unique_id=1664683929]
 position = Vector2(0, 3)
 shape = SubResource("RectangleShape2D_q2kax")
+
+[node name="Goal" parent="." index="14" unique_id=1549691577]
+position = Vector2(379, 320)
+
+[node name="CollisionShape2D" parent="Goal" index="0" unique_id=846042737]
+position = Vector2(-7, -26)
+shape = SubResource("RectangleShape2D_t1e8u")
 
 [node name="Door_W" parent="Doors" parent_id_path=PackedInt32Array(100887244) index="0" unique_id=90744966 instance=ExtResource("2_ahxj5")]
 position = Vector2(-10, 326)
@@ -61,7 +71,7 @@ spawn_direction = "right"
 
 [node name="CollisionShape2D" parent="Doors/Door_W" index="0" unique_id=123275524]
 position = Vector2(0, -14)
-shape = SubResource("RectangleShape2D_5pxtx")
+shape = SubResource("RectangleShape2D_6cpca")
 
 [node name="Spawn" parent="Doors/Door_W" index="1" unique_id=418582168]
 position = Vector2(33, 8)

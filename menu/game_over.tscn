@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b5tgw4txctcp5"]
 
 [ext_resource type="Script" uid="uid://dd2f7bj6j6ftw" path="res://menu/game_over.gd" id="1_rkkr6"]
-[ext_resource type="Texture2D" uid="uid://b2gu5qsi4stj0" path="res://menu/menu_assets/Retro Pixel-Art IT Server Room.png" id="2_rkkr6"]
+[ext_resource type="Texture2D" uid="uid://dbe5t1glc4exm" path="res://levels/level_assets/Blackhole2Purple.png" id="2_rkkr6"]
 
 [sub_resource type="Theme" id="Theme_title"]
 default_font_size = 12
@@ -48,14 +48,15 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -44.000015
-offset_top = 1.9999981
-offset_right = 710.28564
-offset_bottom = 174.85706
+offset_left = -83.0
+offset_top = -13.999998
+offset_right = 388.42847
+offset_bottom = 211.71423
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.7, 0.7)
 texture = ExtResource("2_rkkr6")
+expand_mode = 1
 stretch_mode = 6
 
 [node name="Tint" type="ColorRect" parent="." unique_id=514520730]

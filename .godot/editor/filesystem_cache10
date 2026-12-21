@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1797819245
+::res://::1797821769
 icon.svg::CompressedTexture2D::196786810933057630::1797819184::1797819184::1::::<><><>0<>0<>976b926bdf247cddca521d06da20df4a<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 main.tscn::PackedScene::2573321527139879998::1797819184::0::1::::<><><>0<>0<><>::
 ::res://assets/::1797819221
@@ -48,16 +48,16 @@ coin-frame-8.png::CompressedTexture2D::894676818385129239::1797819184::179781918
 coin-frame-9.png::CompressedTexture2D::4841696140057613852::1797819184::1797819184::1::::<><><>0<>0<>12caeee2edab872290fe7b8e530441f1<>res://.godot/imported/coin-frame-9.png-42bb6a82c6f6067b54613cd513bd6a4a.ctex::
 coin-frame-10.png::CompressedTexture2D::2809951894057847882::1797819184::1797819184::1::::<><><>0<>0<>e4f013ac5b36f98ba37a86afbabc2392<>res://.godot/imported/coin-frame-10.png-605598595b26bb5da79602d6a4b2328e.ctex::
 coin-frame-11.png::CompressedTexture2D::5339756628996275049::1797819184::1797819184::1::::<><><>0<>0<>ed04a6cdeee170564e66a64f1ed3534b<>res://.godot/imported/coin-frame-11.png-dbd577846a14784d89f88b4c0cd88573.ctex::
-::res://levels/::1797819221
-1a.tscn::PackedScene::6516319542008475169::1797819184::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://bhcm2g21kqqma::::res://levels/level_assets/Hopper.png
-1b.tscn::PackedScene::4240253637921360207::1797819184::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png
-1c.tscn::PackedScene::5101558778264351312::1797819184::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://dbyos8c3elo5u::::res://levels/level_assets/Stinger.png
+::res://levels/::1797821757
+1a.tscn::PackedScene::6516319542008475169::1797821752::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://bhcm2g21kqqma::::res://levels/level_assets/Hopper.png
+1b.tscn::PackedScene::4240253637921360207::1797819465::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png
+1c.tscn::PackedScene::5101558778264351312::1797819890::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c2tptqnx47jgi::::res://items/door.tscn<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn<>uid://dbyos8c3elo5u::::res://levels/level_assets/Stinger.png
 camera_zone.gd::GDScript::3347460816676487925::1797819184::0::1::::CameraZone<>Area2D<><>0<>0<><>::
 camera_zone.tscn::PackedScene::7011478908253842633::1797819184::0::1::::<><><>0<>0<><>::uid://bnxsgqktuska4::::res://levels/camera_zone.gd
 game_camera.gd::GDScript::3117127841866865414::1797819184::0::1::::GameCamera<>Camera2D<><>0<>0<><>::
 level_01.tscn::PackedScene::2991579343875428325::1797819184::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://dvqv8ogs0nnpl::::res://levels/level_assets/SuperITGuyMap1-1.png<>uid://dorouogbae2la::::res://enemies/enemy.tscn
 level_02.tscn::PackedScene::6772914265118974765::1797819184::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn
-level_base.gd::GDScript::6194038286013965741::1797819184::0::1::::<>Node2D<><>0<>0<><>::
+level_base.gd::GDScript::6194038286013965741::1797821752::0::1::::<>Node2D<><>0<>0<><>::
 level_base.tscn::PackedScene::8274147332162236308::1797819184::0::1::::<><><>0<>0<><>::uid://cuio515dxmjcv::::res://levels/level_base.gd<>uid://cyteoa42qqttr::::res://levels/level_assets/OfficeTileset.png<>uid://dgm1da2288il6::::res://levels/level_assets/Hadrun-IV_tileset.png<>uid://dvl2xtvp1rj0b::::res://ui/hud.tscn<>uid://cxh13ybsqc6os::::res://assets/audio/850263__loudkevin__ocean-185bpmloop.mp3<>uid://dwdsxnshxp2iv::::res://player/player.tscn<>uid://bkn7v0870msao::::res://levels/game_camera.gd
 level_test.tscn::PackedScene::41420298015245838::1797819184::0::1::::<><><>0<>0<><>::uid://dp5b86lku6upo::::res://levels/level_base.tscn<>uid://c65obeobgclw8::::res://levels/camera_zone.tscn
 ::res://levels/level_assets/::1797819221
@@ -67,11 +67,11 @@ Hopper.png::CompressedTexture2D::2882648523061229304::1797819184::1797819184::1:
 OfficeTileset.png::CompressedTexture2D::6496864707159966851::1797819184::1797819184::1::::<><><>0<>0<>2663c4853e039d6eed7264d2192c736e<>res://.godot/imported/OfficeTileset.png-1b8d8635c2baab1aad0e9ba470e4b546.ctex::
 Stinger.png::CompressedTexture2D::7279879880641939168::1797819184::1797819184::1::::<><><>0<>0<>ca3815e90450e39f2d49a976f136d7d5<>res://.godot/imported/Stinger.png-c5556d8eaf72a82c5fee481199facedc.ctex::
 SuperITGuyMap1-1.png::CompressedTexture2D::8667592545037398005::1797819184::1797819184::1::::<><><>0<>0<>41d7b19bca9a943ce99b4356a494bc88<>res://.godot/imported/SuperITGuyMap1-1.png-6f85e86da5c4cf10e910640028206737.ctex::
-::res://main/::1797819212
-game_state.gd::GDScript::3142744936147149668::1797819184::0::1::::<>Node<><>0<>0<><>::
-main.gd::GDScript::1795955428511759440::1797819184::0::1::::<>Node<><>0<>0<><>::
+::res://main/::1797820519
+game_state.gd::GDScript::3142744936147149668::1797820517::0::1::::<>Node<><>0<>0<><>::
+main.gd::GDScript::1795955428511759440::1797820113::0::1::::<>Node<><>0<>0<><>::
 main.tscn::PackedScene::3083751002937128301::1797819184::0::1::::<><><>0<>0<><>::uid://0t8eg1v3iips::::res://main/main.gd
-::res://menu/::1797819217
+::res://menu/::1797820691
 controls.gd::GDScript::3458114918464699372::1797819184::0::1::::<>Control<><>0<>0<><>::
 controls.tscn::PackedScene::2376871719557571363::1797819184::0::1::::<><><>0<>0<><>::uid://bpjewaqf0dxjw::::res://menu/controls.gd<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png
 game_over.gd::GDScript::7425927579570143192::1797819184::0::1::::<>Control<><>0<>0<><>::
@@ -81,8 +81,8 @@ intro.tscn::PackedScene::897708738963932534::1797819184::0::1::::<><><>0<>0<><>:
 menu.gd::GDScript::5977809477343169416::1797819184::0::1::::<>Control<><>0<>0<><>::
 menu.tscn::PackedScene::6474163340428202633::1797819184::0::1::::<><><>0<>0<><>::uid://crfxwb6n3frlg::::res://menu/menu.gd<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://b8udxvurnlmw3::::res://assets/audio/852701__logicmoon__neon-bleed.wav
 title.gd::GDScript::4795344965579744629::1797819184::0::1::::<>Control<><>0<>0<><>::
-title.tscn::PackedScene::1449367037592735332::1797819184::0::1::::<><><>0<>0<><>::uid://cak5vpn232c6x::::res://menu/title.gd<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://d117vdibr588y::::res://assets/Kenney Thick.ttf<>uid://b8udxvurnlmw3::::res://assets/audio/852701__logicmoon__neon-bleed.wav
-win.gd::GDScript::7179568504970949836::1797819184::0::1::::<>Control<><>0<>0<><>::
+title.tscn::PackedScene::1449367037592735332::1797820687::0::1::::<><><>0<>0<><>::uid://cak5vpn232c6x::::res://menu/title.gd<>uid://dbe5t1glc4exm::::res://levels/level_assets/Blackhole2Purple.png<>uid://d117vdibr588y::::res://assets/Kenney Thick.ttf<>uid://b8udxvurnlmw3::::res://assets/audio/852701__logicmoon__neon-bleed.wav
+win.gd::GDScript::7179568504970949836::1797820687::0::1::::<>Control<><>0<>0<><>::
 win.tscn::PackedScene::6593689134423599947::1797819184::0::1::::<><><>0<>0<><>::uid://daj3pdv5s02o3::::res://menu/win.gd<>uid://b2gu5qsi4stj0::::res://menu/menu_assets/Retro Pixel-Art IT Server Room.png
 ::res://menu/menu_assets/::1797819217
 Retro Pixel-Art IT Server Room.png::CompressedTexture2D::4295174510699858935::1797819184::1797819184::1::::<><><>0<>0<>59ad76710018dbb02ef6de1e5951e788<>res://.godot/imported/Retro Pixel-Art IT Server Room.png-b2759abf9b0f7314bf5c29e0744f8e7f.ctex::
